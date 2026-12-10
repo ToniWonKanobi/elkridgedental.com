@@ -128,6 +128,19 @@
       "q" : 100,
       "rq" : 75
     },
+    "\/img\/family3.jpeg" : {
+      "ft" : 16384,
+      "iS" : 1461246,
+      "jF" : 0,
+      "oA" : 0,
+      "oAP" : "\/img\/family3.jpg",
+      "oF" : 0,
+      "oIPL" : 0,
+      "opt" : 0,
+      "ou" : "lpckwebp-none",
+      "q" : 100,
+      "rq" : 75
+    },
     "\/img\/logo.svg" : {
       "ft" : 2097152,
       "miP" : 0,
@@ -256,7 +269,7 @@
   },
   "projectAttributes" : {
     "creationDate" : 652032767.68534994,
-    "displayValue" : "elkridge.dental",
+    "displayValue" : "elkridgedental.com",
     "displayValueWasSetByUser" : 1,
     "iconImageName" : "\/img\/apple-touch-icon.png",
     "iconImageWasSetByUser" : 0

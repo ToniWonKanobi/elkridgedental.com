@@ -68,13 +68,7 @@ header {
 
 .logo {
   width: clamp(100px, 50%, 20vw);
-  margin: 1em;
-}
-.logo .logo-background-fill-space-around-leaf {
-  fill: rgb(120, 70, 40);
-}
-.winter-spring .logo .logo-background-fill-space-around-leaf {
-  fill: rgb(81, 89, 87);
+  margin: 1em auto;
 }
 
 .title {
@@ -131,7 +125,7 @@ h2 {
 }
 
 .rotating-image {
-  background-image: url(/img/family2.jpeg);
+  background-image: url(/img/family3.jpeg);
   background-size: cover;
   height: 20em;
 }
