@@ -151,6 +151,16 @@
       "plM" : 52780316221407,
       "prP" : 0
     },
+    "\/img\/logoWS.svg" : {
+      "ft" : 2097152,
+      "miP" : 0,
+      "oA" : 2,
+      "oAP" : "\/img\/logoWS.svg",
+      "oF" : 0,
+      "opt" : 0,
+      "plM" : 52780316221407,
+      "prP" : 0
+    },
     "\/img\/office.jpg" : {
       "ft" : 16384,
       "iS" : 126950,
@@ -166,7 +176,7 @@
     },
     "\/img\/operatory.jpg" : {
       "ft" : 16384,
-      "iS" : 113273,
+      "iS" : 126213,
       "jF" : 0,
       "oA" : 0,
       "oAP" : "\/img\/operatory.jpg",

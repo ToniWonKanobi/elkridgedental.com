@@ -67,7 +67,7 @@ header {
 }
 
 .logo {
-  width: clamp(100px, 50%, 20vw);
+  width: clamp(100px, 50%, 10vw);
   margin: 1em auto;
 }
 

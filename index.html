@@ -4,11 +4,11 @@
 	<title>Elk Ridge Dental</title>
 	<meta charset="utf-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<link rel="icon" href="/favicon.ico" type="image/png">
+	<link rel="icon" href="/img/favicon.ico" type="image/png">
 	<link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
 	<link rel="mask-icon" href="/img/safari-pinned-tabs-icon.svg" 
  color="#804321">
- 	<meta property="og:image" content="/img/family2.jpeg" />
+ 	<meta property="og:image" content="/img/family3.jpeg" />
 	<link rel="stylesheet" type="text/css" href="/styles.css">
 	<!-- <link rel="stylesheet" type="text/css" href="https://cloud.typography.com/7099154/6540032/css/fonts.css"/> -->
 </head>
@@ -23,12 +23,34 @@
 			document.body.classList.add("winter-spring");
 		} else if ( month = 11 ) {
 			document.body.classList.add("winter-spring");
+			// Just to test that it's working
+			// else if ( month === 5 )
 		}
+	</script>
+	
+	<!-- Thanks AI! -->
+	<script>
+		function updateLogoBasedOnMonth() {
+		  const now = new Date();
+		  const month = now.getMonth(); // 0 = Jan, 1 = Feb, ..., 11 = Dec
+		  const image = document.getElementById("logo");
+	
+		  if ( month <=4 ) {
+		  } else if ( month === 11 ) {
+			image.src = "/img/logoWS.svg";
+			// Just to test that it's working
+			// else if ( month === 5 )
+		  }
+		}
+		// This line makes it so that we don't have to put the script *after* the actual <img> with the #logo id. Thanks AI!
+		document.addEventListener("DOMContentLoaded", updateLogoBasedOnMonth);
 	</script>
 	
 	<header>
 		<a href="/">
-			<img class="logo" src="/img/logo.svg">
+			<!-- Include a default fallback image in case JS is disabled -->
+			<!-- Thanks AI! -->
+			<img id="logo" class="logo" src="/img/logo.svg" alt="ERD Logo">
 		</a>
 		<h1 class="title">
 			<a href="#info" title="Homepage">Elk Ridge Dental
